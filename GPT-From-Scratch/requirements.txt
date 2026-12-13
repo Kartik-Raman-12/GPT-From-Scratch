@@ -1,0 +1,11 @@
+# Core (all preinstalled on Google Colab)
+torch>=2.1
+numpy
+pandas
+pyarrow          # reads the WikiText-2 parquet files
+matplotlib
+
+# Optional
+tiktoken         # GPT-2 tokenizer comparison (notebook 01)
+gradio           # web demo (app.py, notebook 08)
+pytest           # tests/

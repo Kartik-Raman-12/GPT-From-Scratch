@@ -1,0 +1,12 @@
+# Re-created by the notebooks; too large for git
+data/
+checkpoints/
+*.pt
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
